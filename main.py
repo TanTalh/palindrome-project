@@ -24,6 +24,7 @@ def choice():
 
             elif int(selected_number) == 3:
                 break
+
             else:
                 print("Выберите один из предложенных вариантов")
                 choice()
