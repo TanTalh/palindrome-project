@@ -25,6 +25,4 @@ def choice():
     else:
         print("Выберите один из предложенных вариантов")
         choice()
-
-
 choice()
